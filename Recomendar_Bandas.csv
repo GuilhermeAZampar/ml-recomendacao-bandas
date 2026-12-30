@@ -1,0 +1,201 @@
+banda,subgenero,decada,peso,velocidade,melodia,energia,vocal_gutural
+Metallica,Thrash Metal,1980,8,8,7,9,2
+Megadeth,Thrash Metal,1980,8,9,8,9,2
+Slayer,Thrash Metal,1980,10,10,3,10,5
+Anthrax,Thrash Metal,1980,8,9,6,9,2
+Exodus,Thrash Metal,1980,9,9,5,9,4
+Testament,Thrash Metal,1980,9,8,6,9,5
+Kreator,Thrash Metal,1980,9,10,4,10,7
+Sodom,Thrash Metal,1980,9,10,3,10,7
+Destruction,Thrash Metal,1980,9,9,4,9,6
+Sepultura,Thrash Metal,1980,9,9,4,10,7
+Overkill,Thrash Metal,1980,8,9,5,9,3
+Annihilator,Thrash Metal,1980,8,9,7,9,3
+Death Angel,Thrash Metal,1980,8,9,6,9,3
+Municipal Waste,Thrash Metal,2000,8,10,4,10,4
+Havok,Thrash Metal,2000,9,9,5,9,4
+Black Sabbath,Heavy Metal,1970,8,4,6,7,1
+Iron Maiden,Heavy Metal,1980,7,8,9,9,1
+Judas Priest,Heavy Metal,1970,8,7,8,9,1
+Motörhead,Heavy Metal,1970,8,9,5,9,3
+Dio,Heavy Metal,1980,7,6,8,8,1
+Ozzy Osbourne,Heavy Metal,1980,7,6,8,8,1
+Saxon,Heavy Metal,1970,7,7,7,8,1
+Accept,Heavy Metal,1970,8,7,7,8,2
+Manowar,Heavy Metal,1980,8,6,8,9,1
+King Diamond,Heavy Metal,1980,8,7,8,8,2
+Mercyful Fate,Heavy Metal,1980,8,7,7,8,2
+Helloween,Power Metal,1980,6,8,10,9,1
+Blind Guardian,Power Metal,1980,7,8,10,9,1
+Stratovarius,Power Metal,1990,6,8,10,8,1
+Rhapsody of Fire,Power Metal,1990,7,8,10,9,1
+Sabaton,Power Metal,2000,7,7,9,9,1
+DragonForce,Power Metal,2000,7,10,9,10,1
+Gamma Ray,Power Metal,1990,7,8,9,9,1
+HammerFall,Power Metal,1990,6,7,9,8,1
+Sonata Arctica,Power Metal,1990,6,8,10,8,1
+Powerwolf,Power Metal,2000,7,7,9,9,1
+Angra,Power Metal,1990,6,8,10,8,1
+Kamelot,Power Metal,1990,6,7,10,8,1
+Korn,Nu Metal,1990,8,6,5,8,5
+Slipknot,Nu Metal,1990,9,8,5,10,7
+Deftones,Nu Metal,1990,8,5,8,8,4
+System of a Down,Nu Metal,1990,8,7,7,9,4
+Linkin Park,Nu Metal,2000,7,7,8,9,4
+Limp Bizkit,Nu Metal,1990,7,6,6,9,4
+Mudvayne,Nu Metal,2000,9,7,6,9,6
+Coal Chamber,Nu Metal,1990,8,6,4,8,5
+Drowning Pool,Nu Metal,2000,8,7,5,9,5
+Papa Roach,Nu Metal,2000,7,7,7,9,3
+Disturbed,Nu Metal,1990,8,6,7,8,3
+Death,Death Metal,1980,10,9,6,9,9
+Morbid Angel,Death Metal,1980,10,10,3,10,10
+Obituary,Death Metal,1980,10,6,3,9,10
+Cannibal Corpse,Death Metal,1990,10,9,2,10,10
+Deicide,Death Metal,1990,10,10,2,10,10
+Carcass,Death Metal,1980,10,9,6,9,9
+Entombed,Death Metal,1990,9,8,4,9,9
+Bolt Thrower,Death Metal,1980,10,6,5,9,9
+Suffocation,Death Metal,1990,10,10,3,10,10
+Nile,Death Metal,1990,10,10,5,10,10
+Kataklysm,Death Metal,1990,9,9,6,9,9
+Arch Enemy,Death Metal,1990,9,8,8,9,9
+In Flames,Death Metal,1990,8,8,9,9,7
+Amon Amarth,Death Metal,1990,9,7,8,9,9
+Pantera,Groove Metal,1990,9,7,5,10,6
+Machine Head,Groove Metal,1990,9,7,6,9,6
+Lamb of God,Groove Metal,1990,9,8,5,10,8
+White Zombie,Groove Metal,1990,8,6,5,9,4
+Chimaira,Groove Metal,2000,9,8,5,9,8
+DevilDriver,Groove Metal,2000,9,8,5,9,8
+Soulfly,Groove Metal,1990,9,7,4,9,7
+Gojira,Groove Metal,1990,9,8,6,9,8
+Five Finger Death Punch,Groove Metal,2000,8,6,7,9,4
+Exhorder,Groove Metal,1990,9,8,4,9,5
+Mayhem,Black Metal,1980,10,10,2,10,10
+Darkthrone,Black Metal,1980,9,9,3,9,10
+Burzum,Black Metal,1990,8,5,5,6,9
+Emperor,Black Metal,1990,9,9,6,9,9
+Immortal,Black Metal,1990,9,9,4,9,9
+Bathory,Black Metal,1980,9,9,4,9,9
+Dimmu Borgir,Black Metal,1990,9,8,7,9,9
+Cradle of Filth,Black Metal,1990,8,9,7,9,9
+Marduk,Black Metal,1990,10,10,2,10,10
+Behemoth,Black Metal,1990,10,9,4,10,10
+Venom,Black Metal,1980,8,8,4,9,7
+Candlemass,Doom Metal,1980,9,3,7,6,1
+Saint Vitus,Doom Metal,1980,9,2,5,6,1
+Pentagram,Doom Metal,1970,8,3,6,6,1
+Electric Wizard,Doom Metal,1990,10,2,4,6,3
+Sleep,Doom Metal,1990,10,2,4,6,2
+My Dying Bride,Doom Metal,1990,8,2,8,5,5
+Cathedral,Doom Metal,1990,9,3,5,6,3
+YOB,Doom Metal,2000,10,2,6,6,5
+Pallbearer,Doom Metal,2010,9,2,8,5,1
+Trouble,Doom Metal,1980,8,4,6,7,1
+Down,Sludge Metal,1990,9,4,6,8,4
+Crowbar,Sludge Metal,1990,10,3,5,7,6
+Eyehategod,Sludge Metal,1990,10,3,2,8,8
+Acid Bath,Sludge Metal,1990,9,5,5,8,7
+Melvins,Sludge Metal,1980,9,4,4,7,3
+Neurosis,Sludge Metal,1990,9,3,5,7,7
+High on Fire,Sludge Metal,2000,10,7,5,9,6
+Mastodon,Sludge Metal,2000,8,7,7,8,5
+Baroness,Sludge Metal,2000,8,5,8,7,4
+Type O Negative,Gothic Metal,1990,8,3,8,6,2
+Paradise Lost,Gothic Metal,1990,7,3,8,6,4
+Moonspell,Gothic Metal,1990,7,5,8,7,5
+Lacuna Coil,Gothic Metal,1990,7,5,9,7,3
+Theatre of Tragedy,Gothic Metal,1990,7,4,8,6,4
+Draconian,Gothic Metal,1990,8,3,9,5,6
+Tiamat,Gothic Metal,1980,7,4,8,6,4
+Rammstein,Industrial Metal,1990,9,5,6,9,3
+Ministry,Industrial Metal,1980,9,7,4,9,5
+Fear Factory,Industrial Metal,1990,9,8,6,9,6
+Static-X,Industrial Metal,1990,9,8,4,9,6
+Rob Zombie,Industrial Metal,1990,8,7,6,9,4
+Marilyn Manson,Industrial Metal,1990,7,5,6,8,3
+Nailbomb,Industrial Metal,1990,9,9,3,10,7
+Godflesh,Industrial Metal,1980,10,4,2,8,7
+Strapping Young Lad,Industrial Metal,1990,10,9,5,10,8
+KMFDM,Industrial Metal,1980,8,7,5,9,3
+Nightwish,Symphonic Metal,1990,6,7,10,8,1
+Epica,Symphonic Metal,2000,7,7,10,8,3
+Within Temptation,Symphonic Metal,1990,6,6,10,7,1
+Therion,Symphonic Metal,1980,7,6,10,8,3
+Apocalyptica,Symphonic Metal,1990,7,6,9,8,1
+Amaranthe,Symphonic Metal,2000,7,8,9,9,4
+Fleshgod Apocalypse,Symphonic Metal,2000,10,10,8,10,10
+Delain,Symphonic Metal,2000,6,6,9,7,1
+Nirvana,Grunge,1990,6,6,7,8,2
+Alice in Chains,Grunge,1990,7,4,8,7,1
+Soundgarden,Grunge,1980,7,5,7,8,1
+Pearl Jam,Grunge,1990,5,5,8,7,1
+Stone Temple Pilots,Grunge,1990,5,5,8,7,1
+Mudhoney,Grunge,1980,6,6,5,8,2
+Silverchair,Grunge,1990,6,6,8,8,1
+Hole,Grunge,1990,6,6,6,8,2
+Temple of the Dog,Grunge,1990,5,4,9,6,1
+L7,Grunge,1980,7,7,5,8,2
+Ramones,Punk,1970,5,9,7,9,1
+The Clash,Punk,1970,4,7,8,8,1
+Sex Pistols,Punk,1970,5,8,6,9,2
+Dead Kennedys,Punk,1980,6,9,6,9,2
+Black Flag,Punk,1980,7,9,4,10,4
+Minor Threat,Punk,1980,7,10,4,10,4
+Bad Brains,Punk,1980,7,10,5,10,4
+Misfits,Punk,1970,6,8,7,9,2
+Bad Religion,Punk,1980,5,9,8,9,1
+The Offspring,Punk,1990,5,8,8,9,1
+Green Day,Punk,1990,4,8,9,9,1
+NOFX,Punk,1980,5,9,7,9,1
+Rancid,Punk,1990,5,8,8,9,2
+Ratos de Porão,Punk,1980,9,10,3,10,6
+Led Zeppelin,Rock,1970,6,5,8,8,1
+Deep Purple,Rock,1970,6,6,8,8,1
+AC/DC,Rock,1970,6,7,7,9,1
+Guns N' Roses,Rock,1980,6,6,9,9,1
+Queen,Rock,1970,4,5,10,8,1
+Pink Floyd,Rock,1970,3,3,10,5,1
+Fleetwood Mac,Rock,1970,2,4,10,5,1
+Van Halen,Rock,1970,5,7,9,9,1
+Aerosmith,Rock,1970,5,6,8,8,1
+Scorpions,Rock,1970,6,6,9,8,1
+The Rolling Stones,Rock,1960,4,5,8,8,1
+The Who,Rock,1960,5,6,8,8,1
+Jimi Hendrix,Rock,1960,6,6,8,9,1
+Foo Fighters,Rock,1990,5,7,8,8,1
+Queens of the Stone Age,Rock,1990,6,6,8,8,1
+The Beatles,Rock,1960,2,4,10,6,1
+The Doors,Rock,1960,3,4,8,6,1
+Cream,Rock,1960,5,5,8,7,1
+The Kinks,Rock,1960,4,6,8,7,1
+The Beach Boys,Rock,1960,1,4,10,5,1
+Creedence Clearwater Revival,Rock,1960,4,5,9,7,1
+Elvis Presley,Rock,1950,2,5,9,7,1
+Chuck Berry,Rock,1950,3,6,8,8,1
+David Bowie,Rock,1970,3,5,9,7,1
+Fleetwood Mac,Rock,1970,2,4,10,5,1
+Lynyrd Skynyrd,Rock,1970,4,5,9,7,1
+ZZ Top,Rock,1970,5,5,7,7,1
+Boston,Rock,1970,4,5,10,7,1
+Journey,Rock,1970,3,5,10,7,1
+Foreigner,Rock,1970,4,5,9,7,1
+Eagles,Rock,1970,2,4,10,5,1
+The Police,Rock,1970,3,6,9,7,1
+U2,Rock,1980,3,5,9,7,1
+Bon Jovi,Rock,1980,4,6,9,8,1
+Def Leppard,Rock,1980,5,6,9,8,1
+Mötley Crüe,Rock,1980,6,7,7,8,1
+Whitesnake,Rock,1980,6,6,8,8,1
+Red Hot Chili Peppers,Rock,1980,4,6,8,8,1
+Radiohead,Rock,1990,3,4,9,5,1
+Oasis,Rock,1990,3,4,9,6,1
+Rush,Rock,1970,5,6,9,7,1
+Yes,Rock,1970,3,5,10,6,1
+King Crimson,Rock,1970,5,5,8,6,1
+Genesis,Rock,1970,3,4,9,5,1
+The Stooges,Punk,1960,6,7,5,9,2
+Blink-182,Punk,1990,3,8,9,8,1
+Sum 41,Punk,1990,5,8,8,9,1
+Raimundos,Punk,1990,7,8,7,9,2
